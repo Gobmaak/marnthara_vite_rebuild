@@ -1,0 +1,30 @@
+/* src/components/AreaBasedItem.css */
+.wooden-blind-item { border-left-color: var(--wooden-blind-color); border-top-color: var(--wooden-blind-color); }
+.wooden-blind-item .item-title, .wooden-blind-item .item-type-display { color: var(--wooden-blind-color); }
+.wooden-blind-item .item-header { background-color: var(--wooden-blind-container-color); }
+.wooden-blind-item .item-type-changer:hover { background-color: var(--wooden-blind-container-color); border-color: var(--wooden-blind-color); }
+
+.roller-blind-item { border-left-color: var(--roller-blind-color); border-top-color: var(--roller-blind-color); }
+.roller-blind-item .item-title, .roller-blind-item .item-type-display { color: var(--roller-blind-color); }
+.roller-blind-item .item-header { background-color: var(--roller-blind-container-color); }
+.roller-blind-item .item-type-changer:hover { background-color: var(--roller-blind-container-color); border-color: var(--roller-blind-color); }
+
+.vertical-blind-item { border-left-color: var(--vertical-blind-color); border-top-color: var(--vertical-blind-color); }
+.vertical-blind-item .item-title, .vertical-blind-item .item-type-display { color: var(--vertical-blind-color); }
+.vertical-blind-item .item-header { background-color: var(--vertical-blind-container-color); }
+.vertical-blind-item .item-type-changer:hover { background-color: var(--vertical-blind-container-color); border-color: var(--vertical-blind-color); }
+
+.partition-item { border-left-color: var(--partition-color); border-top-color: var(--partition-color); }
+.partition-item .item-title, .partition-item .item-type-display { color: var(--partition-color); }
+.partition-item .item-header { background-color: var(--partition-container-color); }
+.partition-item .item-type-changer:hover { background-color: var(--partition-container-color); border-color: var(--partition-color); }
+
+.pleated-screen-item { border-left-color: var(--pleated-screen-color); border-top-color: var(--pleated-screen-color); }
+.pleated-screen-item .item-title, .pleated-screen-item .item-type-display { color: var(--pleated-screen-color); }
+.pleated-screen-item .item-header { background-color: var(--pleated-screen-container-color); }
+.pleated-screen-item .item-type-changer:hover { background-color: var(--pleated-screen-container-color); border-color: var(--pleated-screen-color); }
+
+.aluminum-blind-item { border-left-color: var(--aluminum-blind-color); border-top-color: var(--aluminum-blind-color); }
+.aluminum-blind-item .item-title, .aluminum-blind-item .item-type-display { color: var(--aluminum-blind-color); }
+.aluminum-blind-item .item-header { background-color: var(--aluminum-blind-container-color); }
+.aluminum-blind-item .item-type-changer:hover { background-color: var(--aluminum-blind-container-color); border-color: var(--aluminum-blind-color); }

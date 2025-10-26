@@ -1,0 +1,46 @@
+/* src/components/WallpaperItem.css */
+.wallpaper-item {
+    border-left-color: var(--wallpaper-color);
+    border-top-color: var(--wallpaper-color);
+}
+.wallpaper-item .item-title,
+.wallpaper-item .item-type-display {
+    color: var(--wallpaper-color);
+}
+.wallpaper-item .item-header {
+    background-color: var(--wallpaper-container-color);
+}
+.wallpaper-item .item-type-changer:hover {
+    background-color: var(--wallpaper-container-color);
+    border-color: var(--wallpaper-color);
+}
+
+.walls-section {
+    padding: 0.75rem;
+    border-top: 1px solid var(--outline);
+}
+.walls-section > p {
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+.walls-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 0.4rem;
+    margin-bottom: 0.75rem;
+}
+.wall-input-row {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 2px;
+    margin: -2px;
+    border-radius: var(--border-radius-sm);
+}
+/* Ensure the add button has appropriate styling */
+.btn-add-wall {
+    width: 100%;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    padding: 0.6rem 1.2rem;
+}

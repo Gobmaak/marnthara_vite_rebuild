@@ -1,0 +1,16 @@
+/* src/components/SetItem.css */
+.set-item {
+    border-left-color: var(--curtain-color);
+    border-top-color: var(--curtain-color);
+}
+.set-item .item-title,
+.set-item .item-type-display {
+    color: var(--curtain-color);
+}
+.set-item .item-header {
+    background-color: var(--curtain-container-color);
+}
+.set-item .item-type-changer:hover {
+    background-color: var(--curtain-container-color);
+    border-color: var(--curtain-color);
+}
